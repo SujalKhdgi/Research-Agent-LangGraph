@@ -1,0 +1,69 @@
+# Environment & Secrets
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+
+# Python & Bytecode
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+*.egg-info/
+dist/
+build/
+.Python
+
+# Virtual Environments
+venv/
+.venv/
+env/
+ENV/
+.conda/
+
+# Databases & Vector Stores
+*.db
+*.sqlite
+*.sqlite3
+*.sqlite3-wal
+*.sqlite3-shm
+chroma_db/
+chroma/
+vectorstore/
+*.faiss
+*.pkl
+
+# Uploaded / Local Data & Documents
+data/
+uploads/
+documents/
+*.pdf
+*.csv
+!sample_data/
+
+# Model & Embedding Caches
+.cache/
+huggingface/
+models/
+*.gguf
+*.bin
+*.safetensors
+
+# Logs & Testing
+*.log
+logs/
+.pytest_cache/
+.coverage
+htmlcov/
+.mypy_cache/
+.ruff_cache/
+
+# IDEs & OS Files
+.vscode/
+.idea/
+*.swp
+*.swo
+.DS_Store
+Thumbs.db
+desktop.ini
